@@ -1,3 +1,1 @@
-Print("Welcome to VS code")
-
-      
+print("Welcome to VS code")
